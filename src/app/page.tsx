@@ -183,7 +183,7 @@ export default function Home() {
             href="https://farhangpt.bond"
             className="btn btn-main btn-shine !px-5 !py-2.5 !text-[13px]"
           >
-            Try FarhanGPT ⚡
+            Try FarhanGPT 
           </motion.a>
         </nav>
       </header>
@@ -232,10 +232,10 @@ export default function Home() {
             className="mt-10 flex flex-wrap items-center justify-center gap-4"
           >
             <motion.a whileTap={{ scale: 0.96 }} href="#work" className="btn btn-main btn-shine">
-              🚀 Explore projects
+              Explore projects
             </motion.a>
             <motion.a whileTap={{ scale: 0.96 }} href="#contact" className="btn btn-ghost btn-shine">
-              Let&apos;s talk →
+              Let's talk →
             </motion.a>
           </motion.div>
 
@@ -256,6 +256,23 @@ export default function Home() {
                 <div className="label mt-1.5">{s.l}</div>
               </div>
             ))}
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, scale: 0.8 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 1, delay: 0.8 }}
+            className="cube-wrap"
+            aria-hidden
+          >
+            <div className="cube">
+              <div className="face f1">AI</div>
+              <div className="face f2">3D</div>
+              <div className="face f3">WEB</div>
+              <div className="face f4">APP</div>
+              <div className="face f5">DEV</div>
+              <div className="face f6">2026</div>
+            </div>
           </motion.div>
         </div>
       </section>
@@ -296,7 +313,7 @@ export default function Home() {
                 href={p.url ?? "#work"}
                 target={p.url ? "_blank" : undefined}
                 rel={p.url ? "noreferrer" : undefined}
-                className="card block"
+                className="card card-3d block"
               >
                 <div className="relative h-52 overflow-hidden">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -340,17 +357,15 @@ export default function Home() {
           <div className="mt-14 grid gap-6 md:grid-cols-3">
             {[
               {
-                icon: "⚡",
+                icon: "",
                 t: "Speed obsessed",
                 d: "Edge caching, tiny bundles and buttery 60fps motion. Slow sites are a choice — I refuse it.",
               },
               {
-                icon: "🤖",
                 t: "AI inside",
                 d: "My own platform, FarhanGPT, powers chat, agents and website building — AI that actually ships.",
               },
               {
-                icon: "🛡️",
                 t: "Built to last",
                 d: "Typed end to end, health-checked 24/7, resilient when things break. Real engineering, not vibes.",
               },
@@ -361,9 +376,9 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-60px" }}
                 transition={{ duration: 0.6, delay: i * 0.12, ease: EASE }}
-                className="card p-8"
+                className="card card-3d p-8"
               >
-                <div className="text-4xl">{f.icon}</div>
+                <div className="feat-ico" />
                 <h3 className="display mt-5 text-2xl">{f.t}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-muted">{f.d}</p>
               </motion.div>
@@ -396,14 +411,14 @@ export default function Home() {
               href="https://farhangpt.bond"
               className="btn btn-main btn-shine !px-8 !py-4 !text-base"
             >
-              ⚡ Open farhangpt.bond
+              Open farhangpt.bond
             </motion.a>
             <motion.a
               whileTap={{ scale: 0.96 }}
               href="https://farhangpt.bond/status"
               className="btn btn-ghost btn-shine !px-8 !py-4 !text-base"
             >
-              🟢 Live status
+              Live status
             </motion.a>
           </div>
         </motion.div>
@@ -427,7 +442,7 @@ export default function Home() {
               Admin
             </a>
           </div>
-          <div className="label">© 2026 Farhan — built with FarhanGPT energy ⚡</div>
+          <div className="label">© 2026 Farhan — built with FarhanGPT energy </div>
         </div>
       </footer>
     </div>
