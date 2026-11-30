@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useScroll, useMotionValue } from "framer-motion";
+import { AnimatePresence, motion, useScroll, useMotionValue } from "framer-motion";
 import { useEffect, useState } from "react";
 
 const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
@@ -132,6 +132,91 @@ function Logo({ size = 34 }: { size?: number }) {
 
 /* ─────────────────────────── page ─────────────────────────── */
 
+/* ─────────────────────────── intro popup ─────────────────────────── */
+
+function IntroPopup() {
+  const [show, setShow] = useState(false);
+
+  useEffect(() => {
+    let t: ReturnType<typeof setTimeout> | undefined;
+    try {
+      if (!sessionStorage.getItem("wabside-intro-seen")) {
+        setShow(true);
+        t = setTimeout(() => setShow(false), 6500);
+      }
+    } catch {
+      /* storage blocked */
+    }
+    return () => clearTimeout(t);
+  }, []);
+
+  const close = () => {
+    setShow(false);
+    try {
+      sessionStorage.setItem("wabside-intro-seen", "1");
+    } catch {
+      /* ignore */
+    }
+  };
+
+  return (
+    <AnimatePresence>
+      {show && (
+        <motion.div
+          className="intro-overlay"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          onClick={close}
+        >
+          <motion.div
+            className="intro-card"
+            initial={{ scale: 0.82, y: 26, opacity: 0 }}
+            animate={{ scale: 1, y: 0, opacity: 1 }}
+            exit={{ scale: 0.9, y: -14, opacity: 0 }}
+            transition={{ duration: 0.55, ease: EASE }}
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button className="intro-x" onClick={close} aria-label="Close">
+              X
+            </button>
+            <div className="intro-stage" aria-hidden>
+              <div className="intro-cube">
+                <div className="cube">
+                  <div className="face f1">W</div>
+                  <div className="face f2">A</div>
+                  <div className="face f3">B</div>
+                  <div className="face f4">S</div>
+                  <div className="face f5">I</div>
+                  <div className="face f6">DE</div>
+                </div>
+              </div>
+              <span className="intro-logo-mark">
+                <svg width="112" height="112" viewBox="0 0 48 48" fill="none" aria-hidden>
+                  <defs>
+                    <linearGradient id="ig" x1="0" y1="0" x2="48" y2="48">
+                      <stop offset="0" stopColor="#7c5cff" />
+                      <stop offset="1" stopColor="#22d3ee" />
+                    </linearGradient>
+                  </defs>
+                  <rect x="2" y="2" width="44" height="44" rx="14" stroke="url(#ig)" strokeWidth="2.5" fill="rgba(124,92,255,0.1)" />
+                  <path d="M16 34V14h16M16 24h12" stroke="url(#ig)" strokeWidth="3.4" strokeLinecap="round" />
+                  <circle cx="33" cy="33" r="3" fill="#8ff0c0" />
+                </svg>
+              </span>
+            </div>
+            <h3 className="intro-title">Wabside</h3>
+            <p className="intro-sub">AI-powered websites, tools aur agents — sab kuch ek hi jagah.</p>
+            <button className="btn btn-main btn-shine" style={{ marginTop: 20 }} onClick={close}>
+              Shuru karo
+            </button>
+          </motion.div>
+        </motion.div>
+      )}
+    </AnimatePresence>
+  );
+}
+
 export default function Home() {
   const [scrolled, setScrolled] = useState(false);
   const [projects, setProjects] = useState<Project[]>(REAL_PROJECTS);
@@ -166,6 +251,9 @@ export default function Home() {
     <div className="grain relative min-h-screen">
       {/* scroll progress */}
       <motion.div className="prog" style={{ scaleX: progress }} />
+
+      {/* intro popup */}
+      <IntroPopup />
 
       {/* nav */}
       <header className={`navbar fixed inset-x-0 top-0 z-50 ${scrolled ? "scrolled" : ""}`}>
