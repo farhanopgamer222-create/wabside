@@ -4,5 +4,8 @@
   "scripts": {
     "build": "echo 'TaproCloud: worker + static assets, no build step needed'",
     "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
   }
 }
