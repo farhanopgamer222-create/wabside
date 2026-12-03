@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Storage VPS">
+<defs>
+  <linearGradient id="bgstorage" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17090b"/><stop offset="0.6" stop-color="#6b1116"/><stop offset="1" stop-color="#17090b"/></linearGradient>
+  <radialGradient id="glstorage" cx="42%" cy="30%" r="70%"><stop offset="0" stop-color="#d6484f" stop-opacity="0.4"/><stop offset="1" stop-color="#d6484f" stop-opacity="0"/></radialGradient>
+  <pattern id="grstorage" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#d6484f" stroke-opacity="0.08"/></pattern>
+</defs>
+<rect width="800" height="450" fill="url(#bgstorage)"/>
+<rect width="800" height="450" fill="url(#glstorage)"/>
+<rect width="800" height="450" fill="url(#grstorage)"/>
+<ellipse cx="400" cy="170" rx="150" ry="38" fill="none" stroke="#d6484f" stroke-opacity="0.42" stroke-width="2"/>
+<ellipse cx="400" cy="240" rx="124" ry="32" fill="none" stroke="#d6484f" stroke-opacity="0.32" stroke-width="2"/>
+<ellipse cx="400" cy="310" rx="98" ry="26" fill="none" stroke="#d6484f" stroke-opacity="0.22" stroke-width="2"/>
+<circle cx="400" cy="225" r="52" fill="#d6484f" opacity="0.16"/>
+<circle cx="400" cy="225" r="22" fill="#d6484f" opacity="0.8"/>
+<rect x="0" y="440" width="800" height="10" fill="#d6484f" opacity="0.75"/></svg>

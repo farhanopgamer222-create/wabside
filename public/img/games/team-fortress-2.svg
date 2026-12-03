@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Team Fortress 2">
+<defs>
+  <linearGradient id="bgteamfortress2" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(34 .5 .5)">
+    <stop offset="0" stop-color="#1a0a0b"/><stop offset="0.55" stop-color="#7a1210"/><stop offset="1" stop-color="#1a0a0b"/>
+  </linearGradient>
+  <radialGradient id="glowteamfortress2" cx="44%" cy="49%" r="62%">
+    <stop offset="0" stop-color="#ff4d4d" stop-opacity="0.42"/><stop offset="0.55" stop-color="#ff4d4d" stop-opacity="0.10"/><stop offset="1" stop-color="#ff4d4d" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="edgeteamfortress2" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ff4d4d" stop-opacity="0"/><stop offset="0.5" stop-color="#ff4d4d" stop-opacity="0.85"/><stop offset="1" stop-color="#ff4d4d" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="gridteamfortress2" width="34" height="34" patternUnits="userSpaceOnUse">
+    <path d="M34 0H0V34" fill="none" stroke="#ff4d4d" stroke-opacity="0.09" stroke-width="1"/>
+  </pattern>
+  <filter id="softteamfortress2" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="16"/>
+  </filter>
+</defs>
+<rect width="800" height="450" fill="url(#bgteamfortress2)"/>
+<rect width="800" height="450" fill="url(#glowteamfortress2)"/>
+<rect width="800" height="450" fill="url(#gridteamfortress2)"/>
+<circle cx="477" cy="219" r="108" fill="none" stroke="#ff4d4d" stroke-opacity="0.26" stroke-width="1.4"/>
+<circle cx="478" cy="199" r="168" fill="none" stroke="#ff4d4d" stroke-opacity="0.21" stroke-width="1.4"/>
+<circle cx="479" cy="189" r="227" fill="none" stroke="#ff4d4d" stroke-opacity="0.16" stroke-width="1.4"/>
+<rect x="30" y="0" width="19" height="450" fill="#ff4d4d" opacity="0.055" transform="skewX(-18)"/>
+<rect x="112" y="0" width="13" height="450" fill="#ff4d4d" opacity="0.055" transform="skewX(-18)"/>
+<rect x="194" y="0" width="23" height="450" fill="#ff4d4d" opacity="0.055" transform="skewX(-18)"/>
+<rect x="276" y="0" width="15" height="450" fill="#ff4d4d" opacity="0.055" transform="skewX(-18)"/>
+<rect x="358" y="0" width="11" height="450" fill="#ff4d4d" opacity="0.055" transform="skewX(-18)"/>
+<rect x="440" y="0" width="9" height="450" fill="#ff4d4d" opacity="0.055" transform="skewX(-18)"/>
+<rect x="522" y="0" width="8" height="450" fill="#ff4d4d" opacity="0.055" transform="skewX(-18)"/>
+<rect x="604" y="0" width="8" height="450" fill="#ff4d4d" opacity="0.055" transform="skewX(-18)"/>
+<rect x="686" y="0" width="8" height="450" fill="#ff4d4d" opacity="0.055" transform="skewX(-18)"/>
+<g><path d="M-40 340 L24 184 L88 340 Z" fill="#1a0a0b" opacity="0.55"/><path d="M88 340 L152 182 L216 340 Z" fill="#1a0a0b" opacity="0.55"/><path d="M216 340 L280 226 L344 340 Z" fill="#1a0a0b" opacity="0.55"/><path d="M344 340 L408 203 L472 340 Z" fill="#1a0a0b" opacity="0.55"/><path d="M472 340 L536 192 L600 340 Z" fill="#1a0a0b" opacity="0.55"/><path d="M600 340 L664 231 L728 340 Z" fill="#1a0a0b" opacity="0.55"/><path d="M728 340 L792 251 L856 340 Z" fill="#1a0a0b" opacity="0.55"/></g>
+<rect x="0" y="340" width="800" height="110" fill="#1a0a0b" opacity="0.85"/>
+<rect x="0" y="340" width="800" height="2" fill="url(#edgeteamfortress2)"/>
+<g transform="translate(400 205)" opacity="0.95">
+  <circle r="96" fill="#1a0a0b" opacity="0.55"/>
+  <circle r="96" fill="none" stroke="#ff4d4d" stroke-opacity="0.5" stroke-width="1.5"/>
+  <g transform="translate(-34 -34) scale(2.833)" stroke="#ff4d4d" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.6 6.4L21 12l-6.4 2.6L12 21l-2.6-6.4L3 12l6.4-2.6L12 3Z"/></g>
+</g>
+<rect x="0" y="440" width="800" height="10" fill="#ff4d4d" opacity="0.75"/>
+</svg>

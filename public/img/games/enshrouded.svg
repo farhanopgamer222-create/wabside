@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Enshrouded">
+<defs>
+  <linearGradient id="bgenshrouded" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(40 .5 .5)">
+    <stop offset="0" stop-color="#1a0909"/><stop offset="0.55" stop-color="#84150f"/><stop offset="1" stop-color="#1a0909"/>
+  </linearGradient>
+  <radialGradient id="glowenshrouded" cx="34%" cy="52%" r="62%">
+    <stop offset="0" stop-color="#f2564b" stop-opacity="0.42"/><stop offset="0.55" stop-color="#f2564b" stop-opacity="0.10"/><stop offset="1" stop-color="#f2564b" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="edgeenshrouded" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#f2564b" stop-opacity="0"/><stop offset="0.5" stop-color="#f2564b" stop-opacity="0.85"/><stop offset="1" stop-color="#f2564b" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="gridenshrouded" width="34" height="34" patternUnits="userSpaceOnUse">
+    <path d="M34 0H0V34" fill="none" stroke="#f2564b" stroke-opacity="0.09" stroke-width="1"/>
+  </pattern>
+  <filter id="softenshrouded" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="16"/>
+  </filter>
+</defs>
+<rect width="800" height="450" fill="url(#bgenshrouded)"/>
+<rect width="800" height="450" fill="url(#glowenshrouded)"/>
+<rect width="800" height="450" fill="url(#gridenshrouded)"/>
+<circle cx="442" cy="190" r="94" fill="none" stroke="#f2564b" stroke-opacity="0.26" stroke-width="1.4"/>
+<circle cx="381" cy="185" r="150" fill="none" stroke="#f2564b" stroke-opacity="0.21" stroke-width="1.4"/>
+<circle cx="350" cy="227" r="218" fill="none" stroke="#f2564b" stroke-opacity="0.16" stroke-width="1.4"/>
+<circle cx="335" cy="203" r="281" fill="none" stroke="#f2564b" stroke-opacity="0.11" stroke-width="1.4"/>
+<circle cx="407" cy="191" r="330" fill="none" stroke="#f2564b" stroke-opacity="0.06" stroke-width="1.4"/>
+<rect x="30" y="0" width="25" height="450" fill="#f2564b" opacity="0.055" transform="skewX(-18)"/>
+<rect x="178" y="0" width="29" height="450" fill="#f2564b" opacity="0.055" transform="skewX(-18)"/>
+<rect x="326" y="0" width="31" height="450" fill="#f2564b" opacity="0.055" transform="skewX(-18)"/>
+<rect x="474" y="0" width="32" height="450" fill="#f2564b" opacity="0.055" transform="skewX(-18)"/>
+<rect x="622" y="0" width="33" height="450" fill="#f2564b" opacity="0.055" transform="skewX(-18)"/>
+<g><path d="M-40 340 L24 203 L88 340 Z" fill="#1a0909" opacity="0.55"/><path d="M88 340 L152 192 L216 340 Z" fill="#1a0909" opacity="0.55"/><path d="M216 340 L280 186 L344 340 Z" fill="#1a0909" opacity="0.55"/><path d="M344 340 L408 228 L472 340 Z" fill="#1a0909" opacity="0.55"/><path d="M472 340 L536 249 L600 340 Z" fill="#1a0909" opacity="0.55"/><path d="M600 340 L664 260 L728 340 Z" fill="#1a0909" opacity="0.55"/><path d="M728 340 L792 265 L856 340 Z" fill="#1a0909" opacity="0.55"/></g>
+<rect x="0" y="340" width="800" height="110" fill="#1a0909" opacity="0.85"/>
+<rect x="0" y="340" width="800" height="2" fill="url(#edgeenshrouded)"/>
+<g transform="translate(400 205)" opacity="0.95">
+  <circle r="96" fill="#1a0909" opacity="0.55"/>
+  <circle r="96" fill="none" stroke="#f2564b" stroke-opacity="0.5" stroke-width="1.5"/>
+  <g transform="translate(-34 -34) scale(2.833)" stroke="#f2564b" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M4 12h16M6.3 6.3l11.4 11.4M17.7 6.3 6.3 17.7"/><circle cx="12" cy="12" r="3"/></g>
+</g>
+<rect x="0" y="440" width="800" height="10" fill="#f2564b" opacity="0.75"/>
+</svg>

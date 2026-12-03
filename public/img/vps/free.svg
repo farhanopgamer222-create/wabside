@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Free VPS">
+<defs>
+  <linearGradient id="bgfree" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#18090a"/><stop offset="0.6" stop-color="#6d1010"/><stop offset="1" stop-color="#18090a"/></linearGradient>
+  <radialGradient id="glfree" cx="42%" cy="30%" r="70%"><stop offset="0" stop-color="#e0392e" stop-opacity="0.4"/><stop offset="1" stop-color="#e0392e" stop-opacity="0"/></radialGradient>
+  <pattern id="grfree" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#e0392e" stroke-opacity="0.08"/></pattern>
+</defs>
+<rect width="800" height="450" fill="url(#bgfree)"/>
+<rect width="800" height="450" fill="url(#glfree)"/>
+<rect width="800" height="450" fill="url(#grfree)"/>
+<circle cx="400" cy="225" r="70" fill="none" stroke="#e0392e" stroke-opacity="0.32" stroke-width="1.5"/>
+<circle cx="400" cy="225" r="122" fill="none" stroke="#e0392e" stroke-opacity="0.26" stroke-width="1.5"/>
+<circle cx="400" cy="225" r="174" fill="none" stroke="#e0392e" stroke-opacity="0.20" stroke-width="1.5"/>
+<circle cx="400" cy="225" r="226" fill="none" stroke="#e0392e" stroke-opacity="0.14" stroke-width="1.5"/>
+<circle cx="400" cy="225" r="34" fill="#e0392e" opacity="0.85"/>
+<circle cx="400" cy="120" r="3" fill="#e0392e" opacity="0.5"/>
+<circle cx="544" cy="147" r="3" fill="#e0392e" opacity="0.5"/>
+<circle cx="688" cy="174" r="3" fill="#e0392e" opacity="0.5"/>
+<circle cx="832" cy="201" r="3" fill="#e0392e" opacity="0.5"/>
+<circle cx="400" cy="228" r="3" fill="#e0392e" opacity="0.5"/>
+<circle cx="544" cy="255" r="3" fill="#e0392e" opacity="0.5"/>
+<circle cx="688" cy="282" r="3" fill="#e0392e" opacity="0.5"/>
+<circle cx="832" cy="309" r="3" fill="#e0392e" opacity="0.5"/>
+<circle cx="400" cy="336" r="3" fill="#e0392e" opacity="0.5"/>
+<circle cx="544" cy="143" r="3" fill="#e0392e" opacity="0.5"/>
+<circle cx="688" cy="170" r="3" fill="#e0392e" opacity="0.5"/>
+<circle cx="832" cy="197" r="3" fill="#e0392e" opacity="0.5"/>
+<rect x="0" y="440" width="800" height="10" fill="#e0392e" opacity="0.75"/></svg>

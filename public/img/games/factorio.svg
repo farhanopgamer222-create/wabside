@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Factorio">
+<defs>
+  <linearGradient id="bgfactorio" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(48 .5 .5)">
+    <stop offset="0" stop-color="#1a0a0b"/><stop offset="0.55" stop-color="#7a1210"/><stop offset="1" stop-color="#1a0a0b"/>
+  </linearGradient>
+  <radialGradient id="glowfactorio" cx="47%" cy="63%" r="62%">
+    <stop offset="0" stop-color="#ff4d4d" stop-opacity="0.42"/><stop offset="0.55" stop-color="#ff4d4d" stop-opacity="0.10"/><stop offset="1" stop-color="#ff4d4d" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="edgefactorio" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ff4d4d" stop-opacity="0"/><stop offset="0.5" stop-color="#ff4d4d" stop-opacity="0.85"/><stop offset="1" stop-color="#ff4d4d" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="gridfactorio" width="34" height="34" patternUnits="userSpaceOnUse">
+    <path d="M34 0H0V34" fill="none" stroke="#ff4d4d" stroke-opacity="0.09" stroke-width="1"/>
+  </pattern>
+  <filter id="softfactorio" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="16"/>
+  </filter>
+</defs>
+<rect width="800" height="450" fill="url(#bgfactorio)"/>
+<rect width="800" height="450" fill="url(#glowfactorio)"/>
+<rect width="800" height="450" fill="url(#gridfactorio)"/>
+<circle cx="390" cy="217" r="95" fill="none" stroke="#ff4d4d" stroke-opacity="0.26" stroke-width="1.4"/>
+<circle cx="435" cy="198" r="150" fill="none" stroke="#ff4d4d" stroke-opacity="0.21" stroke-width="1.4"/>
+<circle cx="457" cy="234" r="218" fill="none" stroke="#ff4d4d" stroke-opacity="0.16" stroke-width="1.4"/>
+<circle cx="468" cy="207" r="281" fill="none" stroke="#ff4d4d" stroke-opacity="0.11" stroke-width="1.4"/>
+<rect x="30" y="0" width="32" height="450" fill="#ff4d4d" opacity="0.055" transform="skewX(-18)"/>
+<rect x="112" y="0" width="33" height="450" fill="#ff4d4d" opacity="0.055" transform="skewX(-18)"/>
+<rect x="194" y="0" width="20" height="450" fill="#ff4d4d" opacity="0.055" transform="skewX(-18)"/>
+<rect x="276" y="0" width="27" height="450" fill="#ff4d4d" opacity="0.055" transform="skewX(-18)"/>
+<rect x="358" y="0" width="17" height="450" fill="#ff4d4d" opacity="0.055" transform="skewX(-18)"/>
+<rect x="440" y="0" width="25" height="450" fill="#ff4d4d" opacity="0.055" transform="skewX(-18)"/>
+<rect x="522" y="0" width="29" height="450" fill="#ff4d4d" opacity="0.055" transform="skewX(-18)"/>
+<rect x="604" y="0" width="18" height="450" fill="#ff4d4d" opacity="0.055" transform="skewX(-18)"/>
+<rect x="686" y="0" width="26" height="450" fill="#ff4d4d" opacity="0.055" transform="skewX(-18)"/>
+<g><path d="M-40 340 L24 238 L88 340 Z" fill="#1a0a0b" opacity="0.55"/><path d="M88 340 L152 209 L216 340 Z" fill="#1a0a0b" opacity="0.55"/><path d="M216 340 L280 240 L344 340 Z" fill="#1a0a0b" opacity="0.55"/><path d="M344 340 L408 210 L472 340 Z" fill="#1a0a0b" opacity="0.55"/><path d="M472 340 L536 195 L600 340 Z" fill="#1a0a0b" opacity="0.55"/><path d="M600 340 L664 233 L728 340 Z" fill="#1a0a0b" opacity="0.55"/><path d="M728 340 L792 252 L856 340 Z" fill="#1a0a0b" opacity="0.55"/></g>
+<rect x="0" y="340" width="800" height="110" fill="#1a0a0b" opacity="0.85"/>
+<rect x="0" y="340" width="800" height="2" fill="url(#edgefactorio)"/>
+<g transform="translate(400 205)" opacity="0.95">
+  <circle r="96" fill="#1a0a0b" opacity="0.55"/>
+  <circle r="96" fill="none" stroke="#ff4d4d" stroke-opacity="0.5" stroke-width="1.5"/>
+  <g transform="translate(-34 -34) scale(2.833)" stroke="#ff4d4d" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m14 6 4 4M4 20l7-7M6 12l6 6M14 6l4 4-3 3-4-4 3-3Z"/></g>
+</g>
+<rect x="0" y="440" width="800" height="10" fill="#ff4d4d" opacity="0.75"/>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Docker VPS">
+<defs>
+  <linearGradient id="bgdocker" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a0a0b"/><stop offset="0.6" stop-color="#7a1210"/><stop offset="1" stop-color="#1a0a0b"/></linearGradient>
+  <radialGradient id="gldocker" cx="42%" cy="30%" r="70%"><stop offset="0" stop-color="#ff4d4d" stop-opacity="0.4"/><stop offset="1" stop-color="#ff4d4d" stop-opacity="0"/></radialGradient>
+  <pattern id="grdocker" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#ff4d4d" stroke-opacity="0.08"/></pattern>
+</defs>
+<rect width="800" height="450" fill="url(#bgdocker)"/>
+<rect width="800" height="450" fill="url(#gldocker)"/>
+<rect width="800" height="450" fill="url(#grdocker)"/>
+<rect x="190" y="140" width="62" height="54" rx="7" fill="#1a0a0b" opacity="0.82" stroke="#ff4d4d" stroke-opacity="0.24"/>
+<rect x="200" y="150" width="42" height="5" rx="2.5" fill="#ff4d4d" opacity="0.35"/>
+<rect x="200" y="162" width="26" height="5" rx="2.5" fill="#ff4d4d" opacity="0.2"/>
+<rect x="262" y="140" width="62" height="54" rx="7" fill="#1a0a0b" opacity="0.82" stroke="#ff4d4d" stroke-opacity="0.24"/>
+<rect x="272" y="150" width="42" height="5" rx="2.5" fill="#ff4d4d" opacity="0.35"/>
+<rect x="272" y="162" width="26" height="5" rx="2.5" fill="#ff4d4d" opacity="0.2"/>
+<rect x="334" y="140" width="62" height="54" rx="7" fill="#1a0a0b" opacity="0.82" stroke="#ff4d4d" stroke-opacity="0.24"/>
+<rect x="344" y="150" width="42" height="5" rx="2.5" fill="#ff4d4d" opacity="0.35"/>
+<rect x="344" y="162" width="26" height="5" rx="2.5" fill="#ff4d4d" opacity="0.2"/>
+<rect x="406" y="140" width="62" height="54" rx="7" fill="#1a0a0b" opacity="0.82" stroke="#ff4d4d" stroke-opacity="0.24"/>
+<rect x="416" y="150" width="42" height="5" rx="2.5" fill="#ff4d4d" opacity="0.35"/>
+<rect x="416" y="162" width="26" height="5" rx="2.5" fill="#ff4d4d" opacity="0.2"/>
+<rect x="478" y="140" width="62" height="54" rx="7" fill="#1a0a0b" opacity="0.82" stroke="#ff4d4d" stroke-opacity="0.38"/>
+<rect x="488" y="150" width="42" height="5" rx="2.5" fill="#ff4d4d" opacity="0.35"/>
+<rect x="488" y="162" width="26" height="5" rx="2.5" fill="#ff4d4d" opacity="0.2"/>
+<rect x="550" y="140" width="62" height="54" rx="7" fill="#1a0a0b" opacity="0.82" stroke="#ff4d4d" stroke-opacity="0.24"/>
+<rect x="560" y="150" width="42" height="5" rx="2.5" fill="#ff4d4d" opacity="0.35"/>
+<rect x="560" y="162" width="26" height="5" rx="2.5" fill="#ff4d4d" opacity="0.2"/>
+<rect x="190" y="206" width="62" height="54" rx="7" fill="#1a0a0b" opacity="0.82" stroke="#ff4d4d" stroke-opacity="0.24"/>
+<rect x="200" y="216" width="42" height="5" rx="2.5" fill="#ff4d4d" opacity="0.35"/>
+<rect x="200" y="228" width="26" height="5" rx="2.5" fill="#ff4d4d" opacity="0.2"/>
+<rect x="262" y="206" width="62" height="54" rx="7" fill="#1a0a0b" opacity="0.82" stroke="#ff4d4d" stroke-opacity="0.24"/>
+<rect x="272" y="216" width="42" height="5" rx="2.5" fill="#ff4d4d" opacity="0.35"/>
+<rect x="272" y="228" width="26" height="5" rx="2.5" fill="#ff4d4d" opacity="0.2"/>
+<rect x="334" y="206" width="62" height="54" rx="7" fill="#1a0a0b" opacity="0.82" stroke="#ff4d4d" stroke-opacity="0.24"/>
+<rect x="344" y="216" width="42" height="5" rx="2.5" fill="#ff4d4d" opacity="0.35"/>
+<rect x="344" y="228" width="26" height="5" rx="2.5" fill="#ff4d4d" opacity="0.2"/>
+<rect x="406" y="206" width="62" height="54" rx="7" fill="#1a0a0b" opacity="0.82" stroke="#ff4d4d" stroke-opacity="0.38"/>
+<rect x="416" y="216" width="42" height="5" rx="2.5" fill="#ff4d4d" opacity="0.35"/>
+<rect x="416" y="228" width="26" height="5" rx="2.5" fill="#ff4d4d" opacity="0.2"/>
+<rect x="478" y="206" width="62" height="54" rx="7" fill="#1a0a0b" opacity="0.82" stroke="#ff4d4d" stroke-opacity="0.24"/>
+<rect x="488" y="216" width="42" height="5" rx="2.5" fill="#ff4d4d" opacity="0.35"/>
+<rect x="488" y="228" width="26" height="5" rx="2.5" fill="#ff4d4d" opacity="0.2"/>
+<rect x="550" y="206" width="62" height="54" rx="7" fill="#1a0a0b" opacity="0.82" stroke="#ff4d4d" stroke-opacity="0.38"/>
+<rect x="560" y="216" width="42" height="5" rx="2.5" fill="#ff4d4d" opacity="0.35"/>
+<rect x="560" y="228" width="26" height="5" rx="2.5" fill="#ff4d4d" opacity="0.2"/>
+<rect x="190" y="272" width="62" height="54" rx="7" fill="#1a0a0b" opacity="0.82" stroke="#ff4d4d" stroke-opacity="0.24"/>
+<rect x="200" y="282" width="42" height="5" rx="2.5" fill="#ff4d4d" opacity="0.35"/>
+<rect x="200" y="294" width="26" height="5" rx="2.5" fill="#ff4d4d" opacity="0.2"/>
+<rect x="262" y="272" width="62" height="54" rx="7" fill="#1a0a0b" opacity="0.82" stroke="#ff4d4d" stroke-opacity="0.24"/>
+<rect x="272" y="282" width="42" height="5" rx="2.5" fill="#ff4d4d" opacity="0.35"/>
+<rect x="272" y="294" width="26" height="5" rx="2.5" fill="#ff4d4d" opacity="0.2"/>
+<rect x="334" y="272" width="62" height="54" rx="7" fill="#1a0a0b" opacity="0.82" stroke="#ff4d4d" stroke-opacity="0.38"/>
+<rect x="344" y="282" width="42" height="5" rx="2.5" fill="#ff4d4d" opacity="0.35"/>
+<rect x="344" y="294" width="26" height="5" rx="2.5" fill="#ff4d4d" opacity="0.2"/>
+<rect x="406" y="272" width="62" height="54" rx="7" fill="#1a0a0b" opacity="0.82" stroke="#ff4d4d" stroke-opacity="0.24"/>
+<rect x="416" y="282" width="42" height="5" rx="2.5" fill="#ff4d4d" opacity="0.35"/>
+<rect x="416" y="294" width="26" height="5" rx="2.5" fill="#ff4d4d" opacity="0.2"/>
+<rect x="478" y="272" width="62" height="54" rx="7" fill="#1a0a0b" opacity="0.82" stroke="#ff4d4d" stroke-opacity="0.38"/>
+<rect x="488" y="282" width="42" height="5" rx="2.5" fill="#ff4d4d" opacity="0.35"/>
+<rect x="488" y="294" width="26" height="5" rx="2.5" fill="#ff4d4d" opacity="0.2"/>
+<rect x="550" y="272" width="62" height="54" rx="7" fill="#1a0a0b" opacity="0.82" stroke="#ff4d4d" stroke-opacity="0.52"/>
+<rect x="560" y="282" width="42" height="5" rx="2.5" fill="#ff4d4d" opacity="0.35"/>
+<rect x="560" y="294" width="26" height="5" rx="2.5" fill="#ff4d4d" opacity="0.2"/>
+<rect x="0" y="440" width="800" height="10" fill="#ff4d4d" opacity="0.75"/></svg>

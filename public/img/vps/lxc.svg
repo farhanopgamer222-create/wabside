@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="LXC VPS">
+<defs>
+  <linearGradient id="bglxc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a0a0b"/><stop offset="0.6" stop-color="#7a1210"/><stop offset="1" stop-color="#1a0a0b"/></linearGradient>
+  <radialGradient id="gllxc" cx="42%" cy="30%" r="70%"><stop offset="0" stop-color="#ff4d4d" stop-opacity="0.4"/><stop offset="1" stop-color="#ff4d4d" stop-opacity="0"/></radialGradient>
+  <pattern id="grlxc" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#ff4d4d" stroke-opacity="0.08"/></pattern>
+</defs>
+<rect width="800" height="450" fill="url(#bglxc)"/>
+<rect width="800" height="450" fill="url(#gllxc)"/>
+<rect width="800" height="450" fill="url(#grlxc)"/>
+<rect x="206" y="60" width="388" height="16" rx="8" fill="#ff4d4d" opacity="0.05"/>
+<rect x="258" y="100" width="284" height="16" rx="8" fill="#ff4d4d" opacity="0.10"/>
+<rect x="169" y="140" width="462" height="16" rx="8" fill="#ff4d4d" opacity="0.15"/>
+<rect x="124" y="180" width="551" height="16" rx="8" fill="#ff4d4d" opacity="0.20"/>
+<rect x="217" y="220" width="365" height="16" rx="8" fill="#ff4d4d" opacity="0.05"/>
+<rect x="264" y="260" width="272" height="16" rx="8" fill="#ff4d4d" opacity="0.10"/>
+<rect x="172" y="300" width="456" height="16" rx="8" fill="#ff4d4d" opacity="0.15"/>
+<rect x="241" y="340" width="318" height="16" rx="8" fill="#ff4d4d" opacity="0.20"/>
+<rect x="275" y="380" width="249" height="16" rx="8" fill="#ff4d4d" opacity="0.05"/>
+<ellipse cx="400" cy="225" rx="250" ry="150" fill="#ff4d4d" opacity="0.1"/>
+<rect x="0" y="440" width="800" height="10" fill="#ff4d4d" opacity="0.75"/></svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Windows RDP">
+<defs>
+  <linearGradient id="bgrdp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#190a0e"/><stop offset="0.6" stop-color="#7c0f26"/><stop offset="1" stop-color="#190a0e"/></linearGradient>
+  <radialGradient id="glrdp" cx="42%" cy="30%" r="70%"><stop offset="0" stop-color="#ff3d68" stop-opacity="0.4"/><stop offset="1" stop-color="#ff3d68" stop-opacity="0"/></radialGradient>
+  <pattern id="grrdp" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#ff3d68" stroke-opacity="0.08"/></pattern>
+</defs>
+<rect width="800" height="450" fill="url(#bgrdp)"/>
+<rect width="800" height="450" fill="url(#glrdp)"/>
+<rect width="800" height="450" fill="url(#grrdp)"/>
+<rect x="230" y="110" width="340" height="210" rx="14" fill="#190a0e" opacity="0.85" stroke="#ff3d68" stroke-opacity="0.45"/>
+<rect x="256" y="136" width="133" height="9" rx="4.5" fill="#ff3d68" opacity="0.42"/>
+<rect x="256" y="170" width="126" height="9" rx="4.5" fill="#ff3d68" opacity="0.36"/>
+<rect x="256" y="204" width="123" height="9" rx="4.5" fill="#ff3d68" opacity="0.30"/>
+<rect x="256" y="238" width="121" height="9" rx="4.5" fill="#ff3d68" opacity="0.24"/>
+<rect x="256" y="272" width="195" height="9" rx="4.5" fill="#ff3d68" opacity="0.18"/>
+<rect x="330" y="330" width="140" height="14" rx="7" fill="#ff3d68" opacity="0.5"/>
+<rect x="380" y="344" width="40" height="22" rx="6" fill="#ff3d68" opacity="0.28"/>
+<rect x="0" y="440" width="800" height="10" fill="#ff3d68" opacity="0.75"/></svg>

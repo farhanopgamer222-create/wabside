@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="KVM VPS">
+<defs>
+  <linearGradient id="bgkvm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17090b"/><stop offset="0.6" stop-color="#6b1116"/><stop offset="1" stop-color="#17090b"/></linearGradient>
+  <radialGradient id="glkvm" cx="42%" cy="30%" r="70%"><stop offset="0" stop-color="#d6484f" stop-opacity="0.4"/><stop offset="1" stop-color="#d6484f" stop-opacity="0"/></radialGradient>
+  <pattern id="grkvm" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#d6484f" stroke-opacity="0.08"/></pattern>
+</defs>
+<rect width="800" height="450" fill="url(#bgkvm)"/>
+<rect width="800" height="450" fill="url(#glkvm)"/>
+<rect width="800" height="450" fill="url(#grkvm)"/>
+<rect x="191" y="130" width="417" height="30" rx="8" fill="#17090b" opacity="0.8" stroke="#d6484f" stroke-opacity="0.35"/>
+<circle cx="213" cy="145" r="4.5" fill="#d6484f" opacity="0.9"/>
+<rect x="233" y="142" width="139" height="6" rx="3" fill="#d6484f" opacity="0.28"/>
+<rect x="176" y="176" width="448" height="30" rx="8" fill="#17090b" opacity="0.8" stroke="#d6484f" stroke-opacity="0.35"/>
+<circle cx="198" cy="191" r="4.5" fill="#d6484f" opacity="0.9"/>
+<rect x="218" y="188" width="149" height="6" rx="3" fill="#d6484f" opacity="0.28"/>
+<rect x="213" y="222" width="374" height="30" rx="8" fill="#17090b" opacity="0.8" stroke="#d6484f" stroke-opacity="0.35"/>
+<circle cx="235" cy="237" r="4.5" fill="#d6484f" opacity="0.9"/>
+<rect x="255" y="234" width="124" height="6" rx="3" fill="#d6484f" opacity="0.28"/>
+<rect x="231" y="268" width="337" height="30" rx="8" fill="#17090b" opacity="0.8" stroke="#d6484f" stroke-opacity="0.35"/>
+<circle cx="253" cy="283" r="4.5" fill="#d6484f" opacity="0.9"/>
+<rect x="273" y="280" width="112" height="6" rx="3" fill="#d6484f" opacity="0.28"/>
+<rect x="241" y="314" width="318" height="30" rx="8" fill="#17090b" opacity="0.8" stroke="#d6484f" stroke-opacity="0.35"/>
+<circle cx="263" cy="329" r="4.5" fill="#d6484f" opacity="0.9"/>
+<rect x="283" y="326" width="106" height="6" rx="3" fill="#d6484f" opacity="0.28"/>
+<rect x="0" y="440" width="800" height="10" fill="#d6484f" opacity="0.75"/></svg>
