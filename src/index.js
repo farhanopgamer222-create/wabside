@@ -313,14 +313,9 @@ async function verifyPassword(password, salt, expectedHex) {
 
 /* ─── store: KV when bound, else in-memory ─── */
 const STORE_KEY = 'tapro:store:v1';
-const memoryStores = new Map(); // per-isolate fallback keyed by nothing (single app)
+let memSnapshot = null; // per-isolate fallback (module scope — never touch env)
 let storePromise = null;
 let writeQueue = Promise.resolve();
-
-function storeMemoryRef(env) {
-  if (!env.__taproMemoryStore) env.__taproMemoryStore = { value: null };
-  return env.__taproMemoryStore;
-}
 
 function normalizeStore(parsed, env) {
   const store = { ...defaultStore(), ...(parsed || {}) };
@@ -337,9 +332,8 @@ function normalizeStore(parsed, env) {
 }
 
 async function persist(env) {
-  const mem = storeMemoryRef(env);
   const snapshot = JSON.stringify(store, null, 2);
-  mem.value = snapshot;
+  memSnapshot = snapshot;
   if (!env.STORE_KV) return; // memory mode
   writeQueue = writeQueue.then(async () => {
     try { await env.STORE_KV.put(STORE_KEY, snapshot); }
@@ -349,15 +343,23 @@ async function persist(env) {
 }
 
 async function ensureStore(env) {
-  if (storePromise) return storePromise;
-  storePromise = (async () => {
+  if (!storePromise) {
+    storePromise = initStore(env).catch((error) => {
+      storePromise = null; // next request retries fresh
+      throw error;
+    });
+  }
+  return storePromise;
+}
+
+async function initStore(env) {
+  {
     let parsed = null;
     if (env.STORE_KV) {
       try { parsed = await env.STORE_KV.get(STORE_KEY, 'json'); }
       catch (error) { console.error('store load failed:', error.message); }
     } else {
-      const mem = storeMemoryRef(env);
-      if (mem.value) { try { parsed = JSON.parse(mem.value); } catch { parsed = null; } }
+      if (memSnapshot) { try { parsed = JSON.parse(memSnapshot); } catch { parsed = null; } }
     }
     const store = normalizeStore(parsed, env);
     // exactly one admin: the configured address
@@ -384,8 +386,7 @@ async function ensureStore(env) {
     }
     store.__adminSeededPassword = adminPassword === 'Tapro.adminDev';
     return store;
-  })();
-  return storePromise;
+  }
 }
 
 let store = null;
@@ -989,7 +990,8 @@ export default {
       return new Response('Not found', { status: 404, headers: { 'Content-Type': 'text/plain' } });
     } catch (error) {
       console.error('Request error:', error);
-      return fail(error.status || 500, error.status ? error.message : 'Something went wrong.');
+      if (error && error.status) return fail(error.status, error.message);
+      return fail(500, 'Something went wrong.', { detail: String((error && error.message) || 'unknown') });
     }
   }
 };
