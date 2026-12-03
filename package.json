@@ -1,0 +1,8 @@
+{
+  "name": "taprocloud-wabside",
+  "private": true,
+  "scripts": {
+    "build": "echo 'TaproCloud: worker + static assets, no build step needed'",
+    "deploy": "wrangler deploy"
+  }
+}
